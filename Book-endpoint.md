@@ -14,16 +14,16 @@ Return list of all Book objects.
 
 ## /api/book/{isbn}
 
-**GET**
+**GET:**
 Return Book object with matched isbn/id.
 
-**PUT**
+**PUT:**
 Update Book object with matched isbn/id.
 
-**DELETE**
+**DELETE:**
 Remove Book object with matched isbn/id.
 
 ## /api/book/search
 
-**GET**
+**GET:**
 Return all Book objects which contain certain string in title/subtitle.
