@@ -12,7 +12,7 @@ Working with ***Book*** objects.
 | publishedDate | long |false | <code>publishedDate = 0</code> |
 | description | string |false | <code>description = Offering accumulated observations (... truncated for better clarity)</code> |
 | pageCount | integer |false | <code>pageCount = 150</code> |
-| thumbnailUrl | string |false | <code>thumbnailUrl = </code> |
+| thumbnailUrl | string |false | <code>thumbnailUrl = http://books.google.com/books/content?id=JIpRKUQSJnIC&printsec=frontcover&img=1&zoom=1&edge=curl&source=gbs_api</code> |
 | language | string |false | <code>language = en</code> |
 | previewLink | string |false | <code>previewLink = http://books.google.pl/books?id=JIpRKUQSJnIC&printsec=frontcover&dq=java&hl=&cd=15&source=gbs_api</code> |
 | rating | double |false | <code>rating = 4.0 </code> |
