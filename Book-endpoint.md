@@ -5,7 +5,7 @@ Working with ***Book*** objects.
 ## Book object model:
 | Name | Type | Required | Examples |
 | ---- | ---- | -------- | -------- |
-| isbn | string | true | <div class="text-inherit">"isbn":"9780974435589"</div> |
+| isbn | string | true | <code>isbn=9780974435589</code> |
 | title | string | false | "title":"Conducting the Java Job Interview" |
 | subtitle | string |false | "subtitle":"IT Manager Guide for Java with Interview Questions" |
 | publisher | string |false | "publisher":"Rampant TechPress" |
