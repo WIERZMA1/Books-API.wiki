@@ -5,19 +5,19 @@ Working with ***Book*** objects.
 ## Book object model:
 | Name | Type | Required | Examples |
 | ---- | ---- | -------- | -------- |
-| isbn | string | true | <code>isbn=9780974435589</code> |
-| title | string | false | "title":"Conducting the Java Job Interview" |
-| subtitle | string |false | "subtitle":"IT Manager Guide for Java with Interview Questions" |
-| publisher | string |false | "publisher":"Rampant TechPress" |
-| publishedDate | long |false | "publishedDate":0 |
-| description | string |false | "description":"Offering accumulated observations (...)." |
-| pageCount | integer |false | "pageCount":150 |
-| thumbnailUrl | string |false | "thumbnailUrl":"" |
-| language | string |false | "language":"en" |
-| previewLink | string |false | "previewLink":"http://books.google.pl/books?id=JIpRKUQSJnIC&printsec=frontcover&dq=java&hl=&cd=15&source=gbs_api" |
-| rating | double |false | "rating":4.0 |
-| authors | list |false | "authors":["Cay S. Horstmann","Gary Cornell" |
-| categories | list |false | "categories":["java","computers"] |
+| isbn | string | true | <code>isbn = 9780974435589</code> |
+| title | string | false | <code>title = Conducting the Java Job Interview</code> |
+| subtitle | string |false | <code>subtitle = IT Manager Guide for Java with Interview Questions</code> |
+| publisher | string |false | <code>publisher = Rampant TechPress</code> |
+| publishedDate | long |false | <code>publishedDate = 0</code> |
+| description | string |false | <code>description = Offering accumulated observations (... truncated for better clarity)</code> |
+| pageCount | integer |false | <code>pageCount = 150</code> |
+| thumbnailUrl | string |false | <code>thumbnailUrl = </code> |
+| language | string |false | <code>language = en</code> |
+| previewLink | string |false | <code>previewLink = http://books.google.pl/books?id=JIpRKUQSJnIC&printsec=frontcover&dq=java&hl=&cd=15&source=gbs_api</code> |
+| rating | double |false | <code>rating = 4.0 </code> |
+| authors | array |false | <code>authors = [Cay S. Horstmann,Gary Cornell]</code> |
+| categories | array |false | <code>categories = [java,computers]</code> |
 
 ## Endpoints:
 * [/api/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooks)
