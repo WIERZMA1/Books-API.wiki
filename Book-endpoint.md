@@ -20,10 +20,10 @@ Working with ***Book*** objects.
 | categories | list |false |  |
 
 ## Endpoints:
-* [/api/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint/_edit#apibooks)
-* [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint/_edit#apibookisbn)
-* [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint/_edit#apibooksearch)
-* [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint/_edit#apicategorycategorynamebooks)
+* [/api/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooks)
+* [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibookisbn)
+* [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooksearch)
+* [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategorycategorynamebooks)
 <br>
 
 ### /api/books
