@@ -10,4 +10,20 @@ Working with Book objects.
 ## /api/books
 
 **GET:**
-List of all Book objects.
+Return list of all Book objects.
+
+## /api/book/{isbn}
+
+**GET**
+Return Book object with matched isbn/id.
+
+**PUT**
+Update Book object with matched isbn/id.
+
+**DELETE**
+Remove Book object with matched isbn/id.
+
+## /api/book/search
+
+**GET**
+Return all Book objects which contain certain string in title/subtitle.
