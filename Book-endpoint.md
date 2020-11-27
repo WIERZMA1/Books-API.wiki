@@ -1,6 +1,6 @@
 # Book
 
-Working with Book objects.
+Working with ***Book*** objects.
 
 **Endpoints**:
 * /api/books
@@ -10,20 +10,35 @@ Working with Book objects.
 ## /api/books
 
 **GET:**
-Return list of all Book objects.
+Return list of all ***Book*** objects.
+| Name | Type | Required | Examples |
+| ---- | ---- | -------- | -------- |
+| isbn | string | true |  |
+| title | string | false |  |
+| subtitle | string |false |  |
+| publisher | string |false |  |
+| publishedDate | long |false |  |
+| description | string |false |  |
+| pageCount | integer |false |  |
+| thumbnailUrl | string |false |  |
+| language | string |false |  |
+| previewLink | string |false |  |
+| rating | double |false |  |
+| authors | list |false |  |
+| categories | list |false |  |
 
 ## /api/book/{isbn}
 
 **GET:**
-Return Book object with matched isbn/id.
+Return ***Book*** object with matched _isbn/id_.
 
 **PUT:**
-Update Book object with matched isbn/id.
+Update ***Book*** object with matched _isbn/id_.
 
 **DELETE:**
-Remove Book object with matched isbn/id.
+Remove ***Book*** object with matched _isbn/id_.
 
 ## /api/book/search
 
 **GET:**
-Return all Book objects which contain certain string in title/subtitle.
+Return all ***Book*** objects which contain certain _string_ in title/subtitle.
