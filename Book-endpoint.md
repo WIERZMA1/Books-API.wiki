@@ -6,6 +6,7 @@ Working with ***Book*** objects.
 * /api/books
 * /api/book/{isbn}
 * /api/book/search
+* /api/category/{categoryName}/books
 
 ## /api/books
 
@@ -42,3 +43,8 @@ Remove ***Book*** object with matched _isbn/id_.
 
 **GET:**
 Return all ***Book*** objects which contain certain _string_ in title/subtitle.
+
+## /api/category/{categoryName}/books
+
+**GET:**
+Return all ***Book*** objects which belong to provided _category_.
