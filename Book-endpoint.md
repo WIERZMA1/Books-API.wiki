@@ -2,12 +2,6 @@
 
 Working with ***Book*** objects.
 
-## Endpoints:
-* /api/books
-* /api/book/{isbn}
-* /api/book/search
-* /api/category/{categoryName}/books
-
 ## Book object model:
 | Name | Type | Required | Examples |
 | ---- | ---- | -------- | -------- |
@@ -24,6 +18,12 @@ Working with ***Book*** objects.
 | rating | double |false |  |
 | authors | list |false |  |
 | categories | list |false |  |
+
+## Endpoints:
+* /api/books
+* /api/book/{isbn}
+* /api/book/search
+* /api/category/{categoryName}/books
 
 ### /api/books
 
