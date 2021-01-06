@@ -1,6 +1,10 @@
-# Book Endpoint
+* [Book](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#book)
+* [Author](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#author)
+* [Category](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#category)
 
-Working with ***Book*** endpoint.
+# Book
+
+Working with ***Book*** endpoints.
 
 ## Book object model:
 | Name | Type | Required | Examples |
