@@ -70,3 +70,20 @@ Return all ***Book*** objects which belong to provided _category_.
 Return all ***Book*** objects which has been written by provided _author_.
 
 ***
+
+# Author
+
+Working with ***Author*** objects.
+
+## Author object model:
+| Name | Type | Required | Examples |
+| ---- | ---- | -------- | -------- |
+| name | string | true | <code>name = Bert Bates</code> |
+| rating | double |false | <code>rating = 4.5 </code> |
+| bookIds | array |false | <code>authors = ["9788324677610","9788324677658"]</code> |
+
+## Endpoints:
+* [/api/authors](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthors)
+* [/api/author/{name}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorname)
+* [/api/author/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorsearch)
+<br>
