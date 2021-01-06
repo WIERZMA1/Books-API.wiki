@@ -24,6 +24,7 @@ Working with ***Book*** objects.
 * [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibookisbn)
 * [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooksearch)
 * [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategorycategorynamebooks)
+* [/api/author/{authorName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorauthornamebooks)
 <br>
 
 ### /api/books
@@ -60,5 +61,12 @@ Return all ***Book*** objects which contain certain _string_ in title/subtitle.
 
 **GET:**
 Return all ***Book*** objects which belong to provided _category_.
+
+***
+
+### /api/author/{authorName}/books
+
+**GET:**
+Return all ***Book*** objects which has been written by provided _author_.
 
 ***
