@@ -24,9 +24,9 @@ Working with ***Book*** endpoints.
 | categories | array |false | <code>categories = [java,computers]</code> |
 
 ## Endpoints:
-* [/api/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooks)
-* [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibookisbn)
-* [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooksearch)
+* [/api/books](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apibooks)
+* [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apibookisbn)
+* [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apibooksearch)
 
 ### /api/books
 
@@ -59,7 +59,7 @@ Return all ***Book*** objects which contain certain _string_ in title/subtitle.
 ***
 <br>
 
-# Author Endpoint
+# Author
 
 Working with ***Author*** endpoint.
 
@@ -71,10 +71,10 @@ Working with ***Author*** endpoint.
 | bookIds | array |false | <code>bookIds = [9788324677610,9788324677658]</code> |
 
 ## Endpoints:
-* [/api/authors](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthors)
-* [/api/author/{name}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorname)
-* [/api/author/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorsearch)
-* [/api/author/{authorName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorauthornamebooks)
+* [/api/authors](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apiauthors)
+* [/api/author/{name}](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apiauthorname)
+* [/api/author/search](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apiauthorsearch)
+* [/api/author/{authorName}/books](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apiauthorauthornamebooks)
 
 ### /api/authors
 
@@ -105,7 +105,7 @@ Return all ***Book*** objects which has been written by provided _author_.
 ***
 <br>
 
-# Category Endpoint
+# Category
 
 Working with ***Category*** endpoint.
 
@@ -116,8 +116,8 @@ Working with ***Category*** endpoint.
 | bookIds | array |false | <code>bookIds = [9788324677610,9788324677658]</code> |
 
 ## Endpoints:
-* [/api/categories](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategories)
-* [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategorycategorynamebooks)
+* [/api/categories](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apicategories)
+* [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/REST-endpoints#apicategorycategorynamebooks)
 
 ### /api/categories
 
