@@ -23,7 +23,6 @@ Working with ***Book*** endpoint.
 * [/api/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooks)
 * [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibookisbn)
 * [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooksearch)
-<br>
 
 ### /api/books
 
@@ -72,7 +71,6 @@ Working with ***Author*** endpoint.
 * [/api/author/{name}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorname)
 * [/api/author/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorsearch)
 * [/api/author/{authorName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorauthornamebooks)
-<br>
 
 ### /api/authors
 
@@ -116,7 +114,6 @@ Working with ***Category*** endpoint.
 ## Endpoints:
 * [/api/categories](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategories)
 * [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategorycategorynamebooks)
-<br>
 
 ### /api/categories
 
@@ -129,3 +126,5 @@ Return list of all ***Categories*** objects.
 
 **GET:**
 Return all ***Book*** objects which belong to provided _category_.
+
+***
