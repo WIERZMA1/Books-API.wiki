@@ -23,8 +23,6 @@ Working with ***Book*** objects.
 * [/api/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooks)
 * [/api/book/{isbn}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibookisbn)
 * [/api/book/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apibooksearch)
-* [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategorycategorynamebooks)
-* [/api/author/{authorName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorauthornamebooks)
 <br>
 
 ### /api/books
@@ -56,20 +54,7 @@ Remove ***Book*** object with matched _isbn/id_.
 Return all ***Book*** objects which contain certain _string_ in title/subtitle.
 
 ***
-
-### /api/category/{categoryName}/books
-
-**GET:**
-Return all ***Book*** objects which belong to provided _category_.
-
-***
-
-### /api/author/{authorName}/books
-
-**GET:**
-Return all ***Book*** objects which has been written by provided _author_.
-
-***
+<br>
 
 # Author
 
@@ -80,10 +65,67 @@ Working with ***Author*** objects.
 | ---- | ---- | -------- | -------- |
 | name | string | true | <code>name = Bert Bates</code> |
 | rating | double |false | <code>rating = 4.5 </code> |
-| bookIds | array |false | <code>authors = ["9788324677610","9788324677658"]</code> |
+| bookIds | array |false | <code>bookIds = [9788324677610,9788324677658]</code> |
 
 ## Endpoints:
 * [/api/authors](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthors)
 * [/api/author/{name}](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorname)
 * [/api/author/search](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorsearch)
+* [/api/author/{authorName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apiauthorauthornamebooks)
 <br>
+
+### /api/authors
+
+**GET:**
+Return list of all ***Author*** objects.
+
+***
+
+### /api/author/{name}
+
+**GET:**
+Return ***Author*** object with matched _name_.
+
+***
+
+### /api/author/search
+
+**GET:**
+Return all ***Author*** objects which contain certain _string_ in name/surname.
+
+***
+
+### /api/author/{authorName}/books
+
+**GET:**
+Return all ***Book*** objects which has been written by provided _author_.
+
+***
+<br>
+
+# Category
+
+Working with ***Category*** objects.
+
+## Category object model:
+| Name | Type | Required | Examples |
+| ---- | ---- | -------- | -------- |
+| name | string | true | <code>name = programming</code> |
+| bookIds | array |false | <code>bookIds = [9788324677610,9788324677658]</code> |
+
+## Endpoints:
+* [/api/categories](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategories)
+* [/api/category/{categoryName}/books](https://github.com/WIERZMA1/Books-API/wiki/Book-endpoint#apicategorycategorynamebooks)
+<br>
+
+### /api/categories
+
+**GET:**
+Return list of all ***Categories*** objects.
+
+***
+
+### /api/category/{categoryName}/books
+
+**GET:**
+Return all ***Book*** objects which belong to provided _category_.
