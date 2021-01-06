@@ -1,6 +1,6 @@
-# Book
+# Book Endpoint
 
-Working with ***Book*** objects.
+Working with ***Book*** endpoint.
 
 ## Book object model:
 | Name | Type | Required | Examples |
@@ -56,9 +56,9 @@ Return all ***Book*** objects which contain certain _string_ in title/subtitle.
 ***
 <br>
 
-# Author
+# Author Endpoint
 
-Working with ***Author*** objects.
+Working with ***Author*** endpoint.
 
 ## Author object model:
 | Name | Type | Required | Examples |
@@ -103,9 +103,9 @@ Return all ***Book*** objects which has been written by provided _author_.
 ***
 <br>
 
-# Category
+# Category Endpoint
 
-Working with ***Category*** objects.
+Working with ***Category*** endpoint.
 
 ## Category object model:
 | Name | Type | Required | Examples |
